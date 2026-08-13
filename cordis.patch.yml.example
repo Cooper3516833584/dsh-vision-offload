@@ -1,0 +1,7 @@
+# 追加到 $DSH_HOME/profiles/<profile>/cordis.patch.yml（例如 web profile）
+# 这是「loader patch」条目：把本插件包注册进组合。name 是包名（对应
+# profiles/node_modules/dsh-vision-offload），id 是组合内的逻辑标识。
+
+- insert:
+    - id: vision-offload
+      name: dsh-vision-offload

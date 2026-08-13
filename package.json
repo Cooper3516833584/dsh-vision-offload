@@ -1,0 +1,17 @@
+{
+  "name": "dsh-vision-offload",
+  "version": "1.0.0",
+  "description": "Codex-style image fallback for text-only models: offload pasted/dropped images to a .b64 file and submit the path as text (host route + web client bundle).",
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": { "default": "./lib/index.js" },
+    "./client": { "default": "./lib/client.js" }
+  },
+  "dsh": {
+    "client": {
+      "platform": "web"
+    }
+  },
+  "license": "MIT"
+}
