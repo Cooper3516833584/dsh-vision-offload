@@ -6,7 +6,8 @@
   "main": "lib/index.js",
   "exports": {
     ".": { "default": "./lib/index.js" },
-    "./client": { "default": "./lib/client.js" }
+    "./client": { "default": "./lib/client.js" },
+    "./package.json": "./package.json"
   },
   "dsh": {
     "client": {
